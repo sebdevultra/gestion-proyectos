@@ -1,0 +1,106 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "manager@test.com",
+      "password": "123",
+      "name": "Carlos Administrador",
+      "role": "manager"
+    },
+    {
+      "id": "2",
+      "email": "user@test.com",
+      "password": "123",
+      "name": "Ana Desarrolladora",
+      "role": "collaborator"
+    },
+    {
+      "id": "3",
+      "email": "juan@empresa.com",
+      "password": "123",
+      "name": "Juan Diseñador",
+      "role": "collaborator"
+    },
+    {
+      "id": "4",
+      "email": "pedro@empresa.com",
+      "password": "123",
+      "name": "Pedro Tester",
+      "role": "collaborator"
+    },
+    {
+      "id": "5",
+      "email": "lucia@empresa.com",
+      "password": "123",
+      "name": "Lucia DevOps",
+      "role": "collaborator"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Rediseño de Web Corporativa",
+      "description": "Migrar el sitio principal a tecnologías modernas.",
+      "status": "En Progreso",
+      "responsible": "Pedro Tester",
+      "createdAt": "2026-05-15",
+      "id": "101"
+    },
+    {
+      "name": "Diseño de Interfaz Mobile",
+      "description": "Crear los prototipos en Figma para la nueva app.",
+      "status": "Pendiente",
+      "responsible": "Juan Diseñador",
+      "createdAt": "2026-05-20",
+      "id": "102"
+    },
+    {
+      "id": "103",
+      "name": "Pruebas de Carga API Finanzas",
+      "description": "Ejecutar scripts de jMeter para validar el rendimiento.",
+      "status": "Completado",
+      "createdAt": "2026-05-25",
+      "responsible": "Pedro Tester"
+    },
+    {
+      "id": "104",
+      "name": "Configuración de CI/CD",
+      "description": "Automatizar los despliegues en AWS con GitHub Actions.",
+      "status": "Completado",
+      "createdAt": "2026-06-01",
+      "responsible": "Lucia DevOps"
+    },
+    {
+      "name": "1",
+      "description": "1",
+      "status": "Pendiente",
+      "responsible": "Juan Diseñador",
+      "createdAt": "2026-06-03",
+      "id": "usDVEauWaRU"
+    },
+    {
+      "name": "2",
+      "description": "2",
+      "status": "En Progreso",
+      "responsible": "Juan Diseñador",
+      "createdAt": "2026-06-03",
+      "id": "d8FXJ-ZDms8"
+    },
+    {
+      "name": "3",
+      "description": "3",
+      "status": "En Progreso",
+      "responsible": "Juan Diseñador",
+      "createdAt": "2026-06-03",
+      "id": "LBaTScxZPJk"
+    },
+    {
+      "name": "4",
+      "description": "4",
+      "status": "Completado",
+      "responsible": "Juan Diseñador",
+      "createdAt": "2026-06-03",
+      "id": "J96PuCd-OfU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
